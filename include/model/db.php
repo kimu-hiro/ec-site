@@ -4,7 +4,7 @@
 require_once __DIR__ . '/../config/const.php';
 
 try {
-    $dsn = 'mysql:host=localhost;dbname=ec_site;charset=utf8mb4';
+    $dsn = 'mysql:host=' . DB_HOST . ';dbname=' . DB_NAME . ';charset=utf8mb4';
     $pro = '';
     $option = [
         // エラーを喋らせる
