@@ -9,3 +9,6 @@ sftp.json
 
 # Excel版はgitに上げられない為
 *.xlsx
+
+#パスワード情報が含まれている為
+const.php
