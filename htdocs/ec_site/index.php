@@ -1,6 +1,3 @@
 <?php
-print "こんにちわん！";
 
-echo "<br>";
-
-echo "ワオーン！";
+require_once __DIR__ . '/../../include/view/login.html';

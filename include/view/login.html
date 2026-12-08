@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html lang="ja">
+
+<head>
+    <meta charset="UTF-8">
+    <title>EC SITE</title>
+</head>
+
+<body>
+    <h1>EC SITE</h1>
+    <h1>ログイン</h1>
+
+    <form class="form" method="post" action="./index.php">
+
+        <div>
+            <label for="user_name">ユーザー名</label>
+            <input type="text" name="user_name" placeholder="こんにちわん" id="user_name" autocomplete="username" required>
+        </div>
+        <div>
+            <label for="password">パスワード</label>
+            <input type="password" name="password" placeholder="わおーん！" id="password" autocomplete="password" required>
+        </div>
+        <button>ログイン</button>
+    </form>
+
+    <a href="./create_user.php">新規登録ページへ</a>
+
+
+</body>
+
+</html>
