@@ -270,7 +270,7 @@ var_dump(関数の名前());'
 
 - [x] 読み込んだだけでは、何も出ない
 - [x] 呼ぶと `object(PDO)` が出る
-- [ ] commit・push した
+- [x] commit・push した
 
 ## 6. git に入れる
 
